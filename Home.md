@@ -7,3 +7,4 @@ https://www.javatpoint.com/mapreduce-word-count-example
 https://www.dezyre.com/hadoop-tutorial/hadoop-mapreduce-wordcount-tutorial
 https://stackoverflow.com/questions/38797473/how-to-remove-files-inside-the-hadoop-directory-at-once
 https://askubuntu.com/questions/372926/bash-syntax-error-near-unexpected-token
+https://stackoverflow.com/questions/48945291/hadoop-unsupported-major-minor-version-52-0
